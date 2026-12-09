@@ -1,21 +1,12 @@
-/* Shared look for support and privacy pages (updated 09/Dec/2026 to match V5 portal). */
+/* Shared bright light look for support and privacy pages (09/Dec/2026). */
 :root {
-  --ink: #1D1D1F;
-  --muted: #6E6E73;
+  color-scheme: light;
+  --ink: #111113;
+  --muted: #5C5C62;
   --bg: #FFFFFF;
   --card: #F5F5F7;
   --line: #E5E5EA;
-  --accent: #1D1D1F;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink: #F5F5F7;
-    --muted: #98989F;
-    --bg: #0B0B0D;
-    --card: #16161A;
-    --line: #26262C;
-    --accent: #F5F5F7;
-  }
+  --accent: #111113;
 }
 * { box-sizing: border-box; }
 body {
