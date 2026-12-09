@@ -1,20 +1,20 @@
-/* Shared look for every app's pages (14/Oct/2026). */
+/* Shared look for support and privacy pages (updated 09/Dec/2026 to match V5 portal). */
 :root {
-  --ink: #1F1A17;
-  --muted: #5E5751;
-  --bg: #F6F4EF;
-  --card: #FFFFFF;
-  --line: #E6E1D8;
-  --accent: #1E6B5A;
+  --ink: #1D1D1F;
+  --muted: #6E6E73;
+  --bg: #FFFFFF;
+  --card: #F5F5F7;
+  --line: #E5E5EA;
+  --accent: #1D1D1F;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --ink: #EDEAE5;
-    --muted: #A9A29A;
-    --bg: #141714;
-    --card: #1E221F;
-    --line: #2E3430;
-    --accent: #5BBFA4;
+    --ink: #F5F5F7;
+    --muted: #98989F;
+    --bg: #0B0B0D;
+    --card: #16161A;
+    --line: #26262C;
+    --accent: #F5F5F7;
   }
 }
 * { box-sizing: border-box; }
@@ -22,23 +22,26 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans HK", "Helvetica Neue", sans-serif;
+  font: 16.5px/1.7 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang HK", "Noto Sans HK", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
-main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
-h1 { font-size: 30px; line-height: 1.25; margin: 0 0 6px; }
-h2 { font-size: 21px; margin: 36px 0 8px; }
-h3 { font-size: 17px; margin: 24px 0 4px; }
+main { max-width: 780px; margin: 0 auto; padding: 56px 24px 80px; }
+h1 { font-size: clamp(30px, 5vw, 40px); line-height: 1.15; letter-spacing: -0.025em; margin: 0 0 10px; }
+h2 { font-size: 22px; letter-spacing: -0.015em; margin: 40px 0 10px; }
+h3 { font-size: 17px; margin: 26px 0 6px; }
 p, li { color: var(--ink); }
+li { margin: 6px 0; }
 .muted { color: var(--muted); font-size: 15px; }
-a { color: var(--accent); }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-color: var(--line); }
+a:hover { text-decoration-color: var(--ink); }
 .card {
   background: var(--card);
   border: 1px solid var(--line);
-  border-radius: 18px;
-  padding: 20px 22px;
-  margin: 16px 0;
+  border-radius: 20px;
+  padding: 24px 26px;
+  margin: 18px 0;
 }
 .card a.title { font-size: 20px; font-weight: 700; text-decoration: none; }
-.lang { display: flex; gap: 14px; margin: 18px 0 8px; font-size: 15px; }
+.lang { display: flex; gap: 14px; flex-wrap: wrap; margin: 18px 0 8px; font-size: 14.5px; }
 hr { border: none; border-top: 1px solid var(--line); margin: 40px 0; }
-footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); }
