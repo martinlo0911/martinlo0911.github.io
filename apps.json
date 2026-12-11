@@ -92,7 +92,7 @@
       "bundleId": "is.workflow.my.app",
       "appStoreId": "915249334",
       "enabled": true,
-      "order": 99,
+      "order": 96,
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/3e/52/07/3e520776-0908-893c-2248-6c9d29a03cc7/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/512x512bb.jpg",
       "appStoreUrl": "https://apps.apple.com/app/id915249334",
       "urlScheme": "shortcuts://",
@@ -103,6 +103,60 @@
       "subtitle": {
         "zh-HK": "臨時測試熱更新同已裝直接開啟，測完會刪走。",
         "en": "Temporary test for hot-update and direct launch."
+      }
+    },
+    {
+      "id": "test-maps",
+      "bundleId": "com.apple.Maps",
+      "appStoreId": "915056765",
+      "enabled": true,
+      "order": 97,
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/53/2e/98532ed4-879d-02f7-5021-84082f28593e/mapsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "appStoreUrl": "https://apps.apple.com/app/id915056765",
+      "urlScheme": "maps://",
+      "name": {
+        "zh-HK": "地圖（測試用）",
+        "en": "Maps (Test)"
+      },
+      "subtitle": {
+        "zh-HK": "臨時測試超過 5 個顯示「更多」，測完會刪走。",
+        "en": "Temporary test for >5 overflow list."
+      }
+    },
+    {
+      "id": "test-podcasts",
+      "bundleId": "com.apple.podcasts",
+      "appStoreId": "525463029",
+      "enabled": true,
+      "order": 98,
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/0a/f3/e80af3fc-6a6b-35c6-1931-272745ed02e7/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "appStoreUrl": "https://apps.apple.com/app/id525463029",
+      "urlScheme": "podcasts://",
+      "name": {
+        "zh-HK": "Podcast（測試用）",
+        "en": "Podcasts (Test)"
+      },
+      "subtitle": {
+        "zh-HK": "臨時測試第 6 個（只出現於二級菜單），測完會刪走。",
+        "en": "Temporary test item #6 (shown in full list)."
+      }
+    },
+    {
+      "id": "test-books",
+      "bundleId": "com.apple.iBooks",
+      "appStoreId": "364709193",
+      "enabled": true,
+      "order": 99,
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/33/db/5833dbdb-b7fd-4638-f028-dec268a4ab8b/booksCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "appStoreUrl": "https://apps.apple.com/app/id364709193",
+      "urlScheme": "ibooks://",
+      "name": {
+        "zh-HK": "圖書（測試用）",
+        "en": "Books (Test)"
+      },
+      "subtitle": {
+        "zh-HK": "臨時測試第 7 個（只出現於二級菜單），測完會刪走。",
+        "en": "Temporary test item #7 (shown in full list)."
       }
     }
   ]
