@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11",
+  "apps": [
+    {
+      "id": "hakobox",
+      "bundleId": "com.martinlo0911.hakobox",
+      "appStoreId": "6823925220",
+      "enabled": true,
+      "order": 1,
+      "iconUrl": "https://martinlo0911.github.io/images/hakobox.png",
+      "appStoreUrl": "https://apps.apple.com/app/id6823925220",
+      "name": {
+        "zh-HK": "Hakobox",
+        "en": "Hakobox",
+        "ja": "Hakobox",
+        "de": "Hakobox"
+      },
+      "subtitle": {
+        "zh-HK": "按戶口及分類記錄收支和預算。",
+        "en": "Track spending and budgets by account and category.",
+        "ja": "口座とカテゴリごとに、支出と予算を記録。",
+        "de": "Ausgaben und Budgets nach Konto und Kategorie erfassen."
+      }
+    },
+    {
+      "id": "cantofamily",
+      "bundleId": "com.martinlo0911.cantofamily",
+      "appStoreId": "6823561918",
+      "enabled": true,
+      "order": 2,
+      "iconUrl": "https://martinlo0911.github.io/images/cantofamily.png",
+      "appStoreUrl": "https://apps.apple.com/app/id6823561918",
+      "name": {
+        "zh-HK": "叫乜好",
+        "en": "CantoFamily",
+        "ja": "CantoFamily",
+        "de": "CantoFamily"
+      },
+      "subtitle": {
+        "zh-HK": "廣東話親戚稱呼計算機，附粵拼及讀音。",
+        "en": "Work out what to call any relative in Cantonese, with Jyutping and pronunciation.",
+        "ja": "親戚の呼び方を広東語で調べられます。粤拼（ジュッピン）と発音つき。",
+        "de": "Wie nennt man Verwandte auf Kantonesisch? Mit Jyutping und Aussprache."
+      }
+    },
+    {
+      "id": "voltane",
+      "bundleId": "com.martinlo0911.voltane",
+      "appStoreId": "6823919864",
+      "enabled": true,
+      "order": 3,
+      "iconUrl": "https://martinlo0911.github.io/images/voltane.png",
+      "appStoreUrl": "https://apps.apple.com/app/id6823919864",
+      "name": {
+        "zh-HK": "Voltane",
+        "en": "Voltane",
+        "ja": "Voltane",
+        "de": "Voltane"
+      },
+      "subtitle": {
+        "zh-HK": "集中記錄入油和充電開支。",
+        "en": "Track fuel fill-ups and EV charging in one place.",
+        "ja": "給油と充電の記録をひとまとめに。",
+        "de": "Tank- und Ladevorgänge an einem Ort erfassen."
+      }
+    },
+    {
+      "id": "tailnest",
+      "bundleId": "com.martinlo0911.tailnest",
+      "appStoreId": "6823919795",
+      "enabled": true,
+      "order": 4,
+      "iconUrl": "https://martinlo0911.github.io/images/tailnest.png",
+      "appStoreUrl": "https://apps.apple.com/app/id6823919795",
+      "name": {
+        "zh-HK": "Tailnest",
+        "en": "Tailnest",
+        "ja": "Tailnest",
+        "de": "Tailnest"
+      },
+      "subtitle": {
+        "zh-HK": "集中管理寵物的健康記錄、提醒及照顧開支。",
+        "en": "Keep your pet’s health records, reminders and care costs together.",
+        "ja": "ペットの健康記録、リマインダー、お世話の費用をひとまとめに。",
+        "de": "Gesundheitsdaten, Erinnerungen und Pflegekosten deines Haustiers an einem Ort."
+      }
+    }
+  ]
+}
