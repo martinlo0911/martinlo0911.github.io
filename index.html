@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>ZHAOYANG LU — iPhone apps</title>
-<meta name="description" content="Small iPhone apps, made with care: Hakobox, CantoFamily, Voltane and Tailnest.">
+<meta name="description" content="Small iPhone apps, made with care: Hakobox, CantoFamily, Voltane, Tailnest and Tethr Remote.">
 <style>
   :root {
     --bg: #FFFFFF;
@@ -25,6 +25,7 @@
     --slide-canto: radial-gradient(circle at 72% 45%, #DCEBFF 0%, #F3F8FF 72%);
     --slide-volt: radial-gradient(circle at 72% 45%, #FFEAD4 0%, #FFF8F0 72%);
     --slide-tail: radial-gradient(circle at 72% 45%, #E6F3D8 0%, #F7FBF2 72%);
+    --slide-tethr: radial-gradient(circle at 72% 45%, #DCE5F2 0%, #F3F6FA 72%);
     --btn-bg: #111113;
     --btn-ink: #FFFFFF;
   }
@@ -192,11 +193,11 @@
   }
   .overview-track::-webkit-scrollbar { display: none; }
   .ov-card {
-    flex: 1 0 268px;
-    max-width: 320px;
-    min-height: 460px;
+    flex: 1 0 216px;
+    max-width: 260px;
+    min-height: 448px;
     border-radius: 26px;
-    padding: 24px 22px 0;
+    padding: 22px 18px 0;
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -224,8 +225,8 @@
     overflow: hidden;
   }
   .ov-phone {
-    width: 196px;
-    height: 336px;
+    width: 176px;
+    height: 318px;
     background: #1C1C1E;
     border-radius: 30px 30px 0 0;
     padding: 7px 7px 0;
@@ -306,6 +307,7 @@
   .slide-canto { background: var(--slide-canto); }
   .slide-volt { background: var(--slide-volt); }
   .slide-tail { background: var(--slide-tail); }
+  .slide-tethr { background: var(--slide-tethr); }
   .more-slide { background: var(--surface); }
 
   .slide-inner { width: 100%; max-width: 1120px; display: grid; grid-template-columns: 1.02fr 0.98fr; align-items: center; gap: 48px; }
@@ -552,6 +554,7 @@
           <li><button type="button" data-open-dir="culture" data-t="catCulture">Language &amp; Culture</button></li>
           <li><button type="button" data-open-dir="mobility" data-t="catMobility">Fuel &amp; EV</button></li>
           <li><button type="button" data-open-dir="pet" data-t="catPet">Pet Care</button></li>
+          <li><button type="button" data-open-dir="camera" data-t="catCamera">Camera &amp; Photo</button></li>
         </ul>
       </div>
       <div class="mega-all-box">
@@ -621,6 +624,13 @@
             </div>
             <div class="ov-card-shot-wrap"><div class="ov-phone"><img class="app-shot" data-shot="tailnest" src="images/screenshots/tailnest-en.png" alt="Tailnest"></div></div>
           </div>
+          <div class="ov-card slide-tethr" data-ov-index="4">
+            <div class="ov-card-head">
+              <img src="images/tethrremote.png" alt="Tethr Remote">
+              <div><div class="ov-card-title">Tethr Remote</div><div class="ov-card-cat" data-t="tethrKind">Camera Companion</div></div>
+            </div>
+            <div class="ov-card-shot-wrap"><div class="ov-phone"><img class="app-shot" data-shot="tethrremote" src="images/screenshots/tethrremote-en.png" alt="Tethr Remote"></div></div>
+          </div>
         </div>
       </div>
 
@@ -631,7 +641,7 @@
         <div class="stage-topbar-inner">
           <div class="stage-badge">
             <h2 data-t="featuredHeading">Featured Apps</h2>
-            <span class="section-count" id="slideCount">01 / 04</span>
+            <span class="section-count" id="slideCount">01 / 05</span>
           </div>
           <div class="stage-right-pill">
             <button type="button" class="more-link-btn" data-open-dir="all" data-t="moreBtn">More Apps →</button>
@@ -785,6 +795,42 @@
           </div>
         </article>
 
+        <!-- 05 Tethr Remote -->
+        <article class="app-slide slide-tethr" data-app="tethrremote">
+          <div class="slide-inner">
+            <div class="slide-info">
+              <div class="slide-app-badge">
+                <img class="slide-icon" src="images/tethrremote.png" alt="Tethr Remote">
+                <span class="slide-cat" data-t="tethrKind">Camera Companion</span>
+              </div>
+              <h3 class="slide-title"><a href="tethrremote/">Tethr Remote</a></h3>
+              <p class="slide-desc" data-t="tethrDesc">Wireless camera remote, local photo transfer and photo editing.</p>
+              <ul class="slide-highlights">
+                <li data-t="tethr1">Bluetooth shutter, focus, BULB and bracket capture</li>
+                <li data-t="tethr2">Local Wi-Fi FTP photo transfer without cloud accounts</li>
+                <li data-t="tethr3">Creative filters, EXIF details and Night Vision mode</li>
+              </ul>
+              <div class="slide-actions">
+                <a class="btn-primary" href="https://apps.apple.com/app/id6838582584" target="_blank" rel="noopener">App Store ↗</a>
+                <a class="link-sec" href="tethrremote/" data-t="support">Support</a>
+                <a class="link-sec" href="tethrremote/privacy.html" data-t="privacy">Privacy Policy</a>
+              </div>
+            </div>
+            <div class="slide-visual">
+              <div class="phone">
+                <div class="screen">
+                  <img class="app-shot" data-shot="tethrremote" src="images/screenshots/tethrremote-en.png" alt="Tethr Remote screenshot" onerror="this.parentElement.classList.add('no-shot')">
+                  <div class="shot-fallback">
+                    <img src="images/tethrremote.png" alt="Tethr Remote">
+                    <strong>Tethr Remote</strong>
+                    <span data-t="tethrKind">Camera Companion</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <!-- Tail "More Apps" Slide -->
         <article class="more-slide" data-more="true">
           <div class="more-inner">
@@ -796,6 +842,7 @@
               <img src="images/cantofamily.png" alt="">
               <img src="images/voltane.png" alt="">
               <img src="images/tailnest.png" alt="">
+              <img src="images/tethrremote.png" alt="">
               <span class="more-icon-plus">+</span>
             </div>
             <button type="button" class="btn-primary" data-open-dir="all" data-t="browseAll">Browse All Apps →</button>
@@ -817,6 +864,7 @@
             <button type="button" class="dot-btn" data-index="1" aria-label="CantoFamily"></button>
             <button type="button" class="dot-btn" data-index="2" aria-label="Voltane"></button>
             <button type="button" class="dot-btn" data-index="3" aria-label="Tailnest"></button>
+            <button type="button" class="dot-btn" data-index="4" aria-label="Tethr Remote"></button>
             <button type="button" class="dot-more" data-open-dir="all" data-t="moreShort">More →</button>
           </div>
           <div class="bottom-right">
@@ -844,6 +892,7 @@
       <a class="support-link-item" href="cantofamily/"><span><span data-t="cantoName">CantoFamily</span> · <span data-t="support">Support</span></span><span class="arr">→</span></a>
       <a class="support-link-item" href="voltane/"><span>Voltane · <span data-t="support">Support</span></span><span class="arr">→</span></a>
       <a class="support-link-item" href="tailnest/"><span>Tailnest · <span data-t="support">Support</span></span><span class="arr">→</span></a>
+      <a class="support-link-item" href="tethrremote/"><span>Tethr Remote · <span data-t="support">Support</span></span><span class="arr">→</span></a>
     </div>
   </section>
 
@@ -889,6 +938,7 @@
       <button type="button" class="dir-pill" data-cat="culture" data-t="catCulture">Language &amp; Culture</button>
       <button type="button" class="dir-pill" data-cat="mobility" data-t="catMobility">Fuel &amp; EV</button>
       <button type="button" class="dir-pill" data-cat="pet" data-t="catPet">Pet Care</button>
+      <button type="button" class="dir-pill" data-cat="camera" data-t="catCamera">Camera &amp; Photo</button>
     </div>
     <div class="dir-grid" id="dirGrid"></div>
   </div>
@@ -929,6 +979,14 @@ var APPS_DATA = [
     support: 'tailnest/', privacy: 'tailnest/privacy.html',
     nameKey: null, defaultName: 'Tailnest',
     kindKey: 'tailKind', descKey: 'tailDesc', featKeys: ['tail1', 'tail2', 'tail3']
+  },
+  {
+    key: 'tethrremote', group: 'camera', icon: 'images/tethrremote.png',
+    shots: { en: 'images/screenshots/tethrremote-en.png', zh: 'images/screenshots/tethrremote-zh.png', ja: 'images/screenshots/tethrremote-ja.png' },
+    store: 'https://apps.apple.com/app/id6838582584',
+    support: 'tethrremote/', privacy: 'tethrremote/privacy.html',
+    nameKey: null, defaultName: 'Tethr Remote',
+    kindKey: 'tethrKind', descKey: 'tethrDesc', featKeys: ['tethr1', 'tethr2', 'tethr3']
   }
 ];
 
@@ -937,7 +995,7 @@ var TEXT = {
     navApps: 'Apps', navContact: 'Contact',
     megaFeatured: 'Featured', megaCategories: 'Browse by Category',
     megaAllDesc: 'Browse every app by category in one place.',
-    catAll: 'All Apps', catFinance: 'Budget & Expense', catCulture: 'Language & Culture', catMobility: 'Fuel & EV', catPet: 'Pet Care',
+    catAll: 'All Apps', catFinance: 'Budget & Expense', catCulture: 'Language & Culture', catMobility: 'Fuel & EV', catPet: 'Pet Care', catCamera: 'Camera & Photo',
     h1: 'Small iPhone apps, made with care.', sub: 'Simple and easy to use. Your data stays on your iPhone.',
     chip1: 'No sign-up', chip2: 'Data stays on your iPhone', chip3: 'Free to download',
     featuredHeading: 'Featured Apps',
@@ -953,13 +1011,15 @@ var TEXT = {
     voltKind: 'Fuel & EV Tracker', voltDesc: 'Track fuel fill-ups and EV charging in one place.',
     volt1: 'Log fuel and charging costs', volt2: 'See consumption and spending trends', volt3: 'Find nearby gas stations and EV chargers',
     tailKind: 'Pet Health Records', tailDesc: 'Keep your pet’s health records, reminders and care costs together.',
-    tail1: 'Record vaccines, medication and vet visits', tail2: 'Track weight and care costs', tail3: 'Pet ID cards with QR codes and Apple Wallet'
+    tail1: 'Record vaccines, medication and vet visits', tail2: 'Track weight and care costs', tail3: 'Pet ID cards with QR codes and Apple Wallet',
+    tethrKind: 'Camera Companion', tethrDesc: 'Wireless camera remote, local photo transfer and photo editing.',
+    tethr1: 'Bluetooth shutter, focus, BULB and bracket capture', tethr2: 'Local Wi-Fi FTP photo transfer without cloud accounts', tethr3: 'Creative filters, EXIF details and Night Vision mode'
   },
   zh: {
     navApps: 'Apps', navContact: '聯絡',
     megaFeatured: '精選推介', megaCategories: '依分類瀏覽',
     megaAllDesc: '按分類瀏覽所有作品。',
-    catAll: '全部 App', catFinance: '記賬及預算', catCulture: '語言與文化', catMobility: '入油及充電', catPet: '寵物照顧',
+    catAll: '全部 App', catFinance: '記賬及預算', catCulture: '語言與文化', catMobility: '入油及充電', catPet: '寵物照顧', catCamera: '相機與攝影',
     h1: '用心製作的 iPhone App', sub: '簡單易用，資料留在你的 iPhone。',
     chip1: '毋須註冊', chip2: '資料留在 iPhone', chip3: '免費下載',
     featuredHeading: '精選推介',
@@ -975,13 +1035,15 @@ var TEXT = {
     voltKind: '入油及充電記錄', voltDesc: '集中記錄入油和充電開支。',
     volt1: '記錄油費及充電費', volt2: '查看能耗及開支趨勢', volt3: '尋找附近的油站及充電站',
     tailKind: '寵物健康記錄', tailDesc: '集中管理寵物的健康記錄、提醒及照顧開支。',
-    tail1: '記錄疫苗、用藥及覆診', tail2: '追蹤體重及照顧開支', tail3: '附 QR 碼的寵物證件，支援 Apple Wallet'
+    tail1: '記錄疫苗、用藥及覆診', tail2: '追蹤體重及照顧開支', tail3: '附 QR 碼的寵物證件，支援 Apple Wallet',
+    tethrKind: '相機遙控與傳圖', tethrDesc: '無線相機遙控、本地相片傳送與濾鏡修圖。',
+    tethr1: '藍牙快門、對焦、BULB 定時曝光與包圍拍攝', tethr2: '本地 Wi-Fi FTP 傳送相片，毋須雲端帳號', tethr3: '內置創意濾鏡、EXIF 資訊及夜視模式'
   },
   ja: {
     navApps: 'アプリ', navContact: 'お問い合わせ',
     megaFeatured: 'おすすめ', megaCategories: 'カテゴリから探す',
     megaAllDesc: 'すべてのアプリをカテゴリ別に探せます。',
-    catAll: 'すべてのアプリ', catFinance: '家計簿・予算', catCulture: '言語・文化', catMobility: '給油・充電', catPet: 'ペットケア',
+    catAll: 'すべてのアプリ', catFinance: '家計簿・予算', catCulture: '言語・文化', catMobility: '給油・充電', catPet: 'ペットケア', catCamera: 'カメラ・写真',
     h1: 'ていねいに作った、小さな iPhone アプリ。', sub: 'シンプルで使いやすく、データはあなたの iPhone に保存されます。',
     chip1: '登録不要', chip2: 'データは iPhone に保存', chip3: '無料ダウンロード',
     featuredHeading: 'おすすめアプリ',
@@ -997,13 +1059,15 @@ var TEXT = {
     voltKind: '給油・充電記録', voltDesc: '給油と充電の記録をひとまとめに。',
     volt1: '燃料代と充電料金を記録', volt2: '燃費・電費と出費の推移を確認', volt3: '近くのガソリンスタンドや充電スポットを検索',
     tailKind: 'ペットの健康記録', tailDesc: 'ペットの健康記録、リマインダー、お世話の費用をひとまとめに。',
-    tail1: 'ワクチン、投薬、通院を記録', tail2: '体重とお世話の費用を管理', tail3: 'QRコード付きのペットIDカードをAppleウォレットに追加'
+    tail1: 'ワクチン、投薬、通院を記録', tail2: '体重とお世話の費用を管理', tail3: 'QRコード付きのペットIDカードをAppleウォレットに追加',
+    tethrKind: 'カメラリモート・転送', tethrDesc: 'ワイヤレスカメラリモコン、ローカル写真転送、フィルター編集。',
+    tethr1: 'Bluetooth シャッター・ピント・BULB・ブラケット撮影', tethr2: 'ローカル Wi-Fi FTP でクラウド不要の写真転送', tethr3: 'クリエイティブフィルター・EXIF 情報・ナイトビジョン'
   },
   de: {
     navApps: 'Apps', navContact: 'Kontakt',
     megaFeatured: 'Empfohlen', megaCategories: 'Nach Kategorie',
     megaAllDesc: 'Alle Apps nach Kategorie auf einen Blick.',
-    catAll: 'Alle Apps', catFinance: 'Haushaltsbuch', catCulture: 'Sprache & Kultur', catMobility: 'Tanken & Laden', catPet: 'Haustiere',
+    catAll: 'Alle Apps', catFinance: 'Haushaltsbuch', catCulture: 'Sprache & Kultur', catMobility: 'Tanken & Laden', catPet: 'Haustiere', catCamera: 'Kamera & Foto',
     h1: 'Kleine iPhone-Apps, mit Sorgfalt gemacht.', sub: 'Einfach zu bedienen. Deine Daten bleiben auf deinem iPhone.',
     chip1: 'Ohne Registrierung', chip2: 'Daten bleiben auf dem iPhone', chip3: 'Kostenlos laden',
     featuredHeading: 'Empfohlene Apps',
@@ -1019,7 +1083,9 @@ var TEXT = {
     voltKind: 'Tank- und Ladeprotokoll', voltDesc: 'Tank- und Ladevorgänge an einem Ort erfassen.',
     volt1: 'Tank- und Ladekosten erfassen', volt2: 'Verbrauch und Ausgaben im Zeitverlauf sehen', volt3: 'Tankstellen und Ladestationen in der Nähe finden',
     tailKind: 'Gesundheitsdaten für Haustiere', tailDesc: 'Gesundheitsdaten, Erinnerungen und Pflegekosten deines Haustiers an einem Ort.',
-    tail1: 'Impfungen, Medikamente und Tierarztbesuche erfassen', tail2: 'Gewicht und Pflegekosten verfolgen', tail3: 'Tierausweise mit QR-Code und Apple Wallet'
+    tail1: 'Impfungen, Medikamente und Tierarztbesuche erfassen', tail2: 'Gewicht und Pflegekosten verfolgen', tail3: 'Tierausweise mit QR-Code und Apple Wallet',
+    tethrKind: 'Kamera-Fernauslöser', tethrDesc: 'Kabellose Kamerasteuerung, lokaler Fototransfer und Bildbearbeitung.',
+    tethr1: 'Bluetooth-Auslöser, Fokus, BULB und Belichtungsreihen', tethr2: 'Lokaler Wi-Fi-FTP-Fototransfer ohne Cloud', tethr3: 'Kreativfilter, EXIF-Daten und Nachtsichtmodus'
   }
 };
 
