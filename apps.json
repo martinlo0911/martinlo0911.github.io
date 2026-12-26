@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-26",
   "apps": [
     {
       "id": "hakobox",
@@ -85,6 +85,27 @@
         "en": "Keep your pet’s health records, reminders and care costs together.",
         "ja": "ペットの健康記録、リマインダー、お世話の費用をひとまとめに。",
         "de": "Gesundheitsdaten, Erinnerungen und Pflegekosten deines Haustiers an einem Ort."
+      }
+    },
+    {
+      "id": "tethrremote",
+      "bundleId": "com.martinlo0911.tethr",
+      "appStoreId": "6838582584",
+      "enabled": true,
+      "order": 5,
+      "iconUrl": "https://martinlo0911.github.io/images/tethrremote.png",
+      "appStoreUrl": "https://apps.apple.com/app/id6838582584",
+      "name": {
+        "zh-HK": "Tethr Remote",
+        "en": "Tethr Remote",
+        "ja": "Tethr Remote",
+        "de": "Tethr Remote"
+      },
+      "subtitle": {
+        "zh-HK": "無線相機遙控、本地相片傳送與濾鏡修圖。",
+        "en": "Wireless camera remote, local photo transfer and photo editing.",
+        "ja": "ワイヤレスカメラリモコン、ローカル写真転送、フィルター編集。",
+        "de": "Kabellose Kamerasteuerung, lokaler Fototransfer und Bildbearbeitung."
       }
     }
   ]
