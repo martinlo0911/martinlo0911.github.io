@@ -74,6 +74,7 @@
       "order": 4,
       "iconUrl": "https://martinlo0911.github.io/images/tailnest.png",
       "appStoreUrl": "https://apps.apple.com/app/id6823919795",
+      "urlScheme": "tailnest://",
       "name": {
         "zh-HK": "Tailnest",
         "en": "Tailnest",
